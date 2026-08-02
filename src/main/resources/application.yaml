@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: dbpop
+  datasource:
+    url: jdbc:postgresql://localhost:5432/dbpop
+    username: postgres
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+logging:
+  file:
+    name: logs/dbpop.log
+  logback:
+    rollingpolicy:
+      clean-history-on-start: true
